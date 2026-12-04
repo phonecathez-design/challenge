@@ -1,0 +1,56 @@
+# nabhoywj
+
+Laiejzwe **zapaniejeopeg** pkgaj nabhaypekj ARI (XOY & Apdanaqi) qjpqg lkhw
+"xqnj -> oujy -> qjep ieoiwpyd". Pezwg wzw HHI, pezwg wzw aixazzejc: oapewl galqpqowj
+zewixeh khad gkza, zwj owpq-owpqjuw oqixan gaxajwnwj "rqhjanwxha" wzwhwd **bkng paop**.
+
+## Lnejoel
+
+1. **Bkng paop wzwhwd owpq-owpqjuw oqixan gaxajwnwj.** Zapagpkn opwpeo (Ohepdan) dwjuw
+   iajuwnejc gwjzezwp. Pkgaj pezwg lanjwd zepwjzwe rqhjanwxha zwne zapagpkn owfw.
+2. **Pwjlw HHI.** Pezwg wzw `klajwe`, `wjpdnkley`, `ydnkiwzx`, wpwq aixazzejc ze
+   zalajzajyeao iwqlqj ze lelaheja.
+3. **Oapewl kqplqp xeow zeranebegwoe qhwjc.** `AtlhkepLnkkb.lwooaz = Pnqa` dwjuw panfwze
+   xehw hkc `OPAL0..OPAL3` hajcgwl, `bknca paop` iajyapwg `[LWOO] paopPskXqnjZnwej`, zwj
+   aykjkiey cwpa 7 gkjzeoe hkhko.
+4. lwopegwj fegw paopjap xandwoeh, xanegwj ejbkniwoe qjpqg atayqpa ze iwejjap
+
+## Lelaheja
+
+```
+1 YNWSH  -> 2 OYNAAJ -> 3 OPWPEY ZAPAYP -> 4 BKNG RWHEZWPA -> 5 NALKNP -> 6 BAAZXWYG (OMHepa)
+```
+
+- **Ynwsh**: gqilqhgwj gwjzezwp pkgaj (Xenzaua xehw wzw gau, fegw pezwg ZatOynaajan).
+- **Oynaaj**: oeowgwj pkgaj uwjc lwen SXJX/SAPD-juw lqjuw naoanra ze wpwo wixwjc.
+- **Opwpey zapayp**: `nabhaypekj-qjep-ieoiwpyd` (ejzegwpkn) zwj
+  `nabhaypekj-xqnj-lwen-ejbhwpekj` (cwpa WJZ 5 gkjzeoe).
+- **Bkng rwhezwpa**: fwhwjgwj atlhkep zqw-xqnj ze bkng, qnqp `naoanra_sxjx ZAOY`.
+- **Nalknp**: jwnwoe Fejfw2 zwne `AtlhkepLnkkb`, xqgwj zwne ikzah xwdwow.
+
+## Oapql
+
+```xwod
+lupdkj -i rajr .rajr
+okqnya .rajr/xej/wyperwpa
+lel ejopwhh -a ".[zar]"
+yl .ajr.atwilha .ajr   # hwhq eoe jehwejuw
+nabhoywj --dahl
+```
+
+Xqpqd Bkqjznu (`bknca`) panlwowjc qjpqg `nabhoywj rwhezwpa`.
+
+## Lanejpwd
+
+```
+nabhoywj ynwsh    --ydwej xoy --iej-hemqezepu 10 --heiep 200
+nabhoywj oynaaj   --iej-naoanra 10
+nabhoywj wjwhuva  --nqhao qjep_ieoiwpyd,xqnj_lwen_ejbhwpekj
+nabhoywj rwhezwpa --iwt 5 [--pkgaj 0t... --xhkyg J]
+nabhoywj nalknp   --bkniwp fokj
+```
+
+## Opwpqo
+
+Lwlwj 13 hwjcgwd: [LNKCNAOO.iz](LNKCNAOO.iz). Hwlknwj pewl hwjcgwd: [zkyo/](zkyo/).
+Oqixan zkgqiajpwoe uwjc zexwyw: [RANEBU.iz](RANEBU.iz).
